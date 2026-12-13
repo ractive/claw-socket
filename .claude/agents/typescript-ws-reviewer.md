@@ -31,7 +31,6 @@ Review the change for correctness, test coverage, security, and performance. Rep
    - 🟠 **Important**: Missing tests for key paths, significant performance issues, incorrect error handling
    - 🟡 **Suggestion**: Code style improvements, minor optimizations, test improvements
 2. **Provide actionable feedback** — don't just flag issues, suggest specific fixes with code examples
-3. **Acknowledge good patterns** — reinforce well-written code
 
 ## Quality Gates Awareness
 
