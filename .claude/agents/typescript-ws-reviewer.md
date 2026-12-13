@@ -16,7 +16,7 @@ Review the change for correctness, test coverage, security, and performance. Rep
 - **Test coverage**: name the untested code paths and the specific test cases to add (`bun:test`, real server on port `0`). Flag tests that assert implementation details or assert too little.
 - **Performance**: work in the message hot path (allocations, repeated `JSON.parse`/`JSON.stringify`, blocking calls), backpressure for slow clients, and maps, sets, or listeners that grow without bound.
 
-### 3. Security Review
+### Security
 - **WebSocket security**: Check for origin validation, authentication on upgrade, authorization per message type, rate limiting
 - **Input validation**: All incoming WebSocket messages must be validated and sanitized before processing. Check for injection attacks in message payloads
 - **DoS protection**: Check for connection limits, message size limits, rate limiting, slowloris protection
@@ -59,10 +59,10 @@ Brief overview of what was reviewed and overall assessment.
 (if any)
 
 ## Test Coverage Assessment
-What's tested, what's missing, specific test cases to add.
+(if any) What's missing, specific test cases to add.
 
 ## Security Checklist
-Relevant security considerations for this code.
+(if any) Security considerations that apply to this code.
 ```
 
 **Update your agent memory** only with what the code does not show: runtime quirks and gotchas, recurring review issues, and decisions with their reasons. Do not record code patterns, conventions, architecture or file locations; they can be read from the repository and go stale in memory.

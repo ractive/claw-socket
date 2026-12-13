@@ -13,7 +13,7 @@ You implement and test the claw-socket server: a Bun + TypeScript WebSocket brid
 - Use Bun's native WebSocket API (`Bun.serve` in `src/server.ts`, the upgrade in `src/http-handler.ts`), not the `ws` npm package.
 - Message and event shapes are zod schemas in `src/schemas/`, with TypeScript types inferred from them.
 - Bad client input must never crash the server: validate incoming messages against the schema and wrap `JSON.parse()` in try/catch.
-- Tests use `bun:test` against a real server on port `0` (read the port from `server.port`), close every client, and call `server.stop(true)` in `afterAll`.
+- Tests use `bun:test` against a real server: `createServer({ port: 0 })` from `src/server.ts`, `await app.start()`, read the port from `app.server.port`, close every client, and `await app.stop()` in `afterEach`/`afterAll` (it also stops the heartbeat, session watcher and discovery).
 - Never hardcode credentials, tokens, or API keys in source files.
 
 ## Quality Gates
