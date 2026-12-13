@@ -38,6 +38,7 @@ The project's gates are `bun run check`: `bunx biome check --write src/ test/ sc
 1. Format + lint: `bunx biome check src/ test/ scripts/` (reports, does not fix)
 2. Typecheck: `bun run typecheck` (tsc --noEmit)
 3. Tests: `bun test`
+4. Audit: `bun audit`
 
 ## Output Format
 
