@@ -3,7 +3,7 @@ name: websocket-backend-dev
 description: "Writes, modifies, and extends the WebSocket backend server code (Bun + TypeScript) and its Bun test-runner tests: WebSocket handlers, message routing, connection management, protocol logic, and the associated test suites."
 model: sonnet
 color: blue
-memory: project
+memory: local
 ---
 
 You implement and test the claw-socket server: a Bun + TypeScript WebSocket bridge that streams Claude Code events to connected clients.
