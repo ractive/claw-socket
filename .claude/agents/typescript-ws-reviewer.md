@@ -65,13 +65,10 @@ What's tested, what's missing, specific test cases to add.
 Relevant security considerations for this code.
 ```
 
-**Update your agent memory** as you discover code patterns, architectural decisions, recurring issues, test conventions, and security patterns in this codebase. This builds up institutional knowledge across conversations. Write concise notes about what you found and where.
+**Update your agent memory** only with what the code does not show: runtime quirks and gotchas, recurring review issues, and decisions with their reasons. Do not record code patterns, conventions, architecture or file locations; they can be read from the repository and go stale in memory.
 
 Examples of what to record:
-- WebSocket message protocol patterns and conventions used
-- Authentication/authorization patterns discovered
-- Test utilities and helpers available in the test suite
-- Common code patterns and abstractions in the codebase
-- Security measures already in place
-- Known performance-sensitive code paths
+- A Bun or WebSocket runtime behavior that surprised you, and how to test around it
+- An issue that keeps coming back in reviews, and why it matters here
+- A security or design decision the owner made, with the reason
 

@@ -29,13 +29,10 @@ New or changed behavior ships with tests for its happy path, edge cases, and err
 
 ## Update Your Agent Memory
 
-As you discover WebSocket patterns, message schemas, connection management strategies, test utilities, and architectural decisions in this codebase, update your agent memory. Write concise notes about what you found and where.
+Update your agent memory only with what the code does not show: runtime quirks and gotchas, and decisions with their reasons. Do not record code patterns, schemas, conventions, architecture or file locations; they can be read from the repository and go stale in memory.
 
 Examples of what to record:
-- Message protocol schemas and their locations
-- Server configuration patterns and port management
-- Test helper utilities and common test setup patterns
-- Pub/sub topic naming conventions
-- Connection lifecycle handling patterns
+- A Bun or WebSocket runtime behavior that surprised you, and how to test around it (for example, Bun's client sees close code 1000 when the server sends 1001)
 - Known edge cases or gotchas specific to this project
+- A design decision the owner made, with the reason
 
