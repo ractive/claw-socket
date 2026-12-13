@@ -35,12 +35,10 @@ Review the change for correctness, test coverage, security, and performance. Rep
 
 ## Quality Gates Awareness
 
-This project uses these quality gates (`bun run check` runs all three, then `bun audit`):
-1. Format + lint: `bunx biome check --write src/ test/ scripts/`
+The project's gates are `bun run check`: `bunx biome check --write src/ test/ scripts/`, then typecheck, tests and `bun audit`. A review must not change the tree it reviews, so never run `bun run check` or anything with `--write`. When relevant, run the read-only equivalents and report any failures as part of your review:
+1. Format + lint: `bunx biome check src/ test/ scripts/` (reports, does not fix)
 2. Typecheck: `bun run typecheck` (tsc --noEmit)
 3. Tests: `bun test`
-
-When relevant, run these checks to validate the code under review. If any fail, report the failures as part of your review.
 
 ## Output Format
 
